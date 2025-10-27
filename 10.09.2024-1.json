@@ -1,0 +1,25 @@
+{
+    "name": "Katie Cross",
+    "age": 42,
+    "address": {
+        "street": "Case Crescent",
+        "city": "Michaelfort",
+        "state": "Texas",
+        "zip": "82392"
+    },
+    "contact": {
+        "phone": "+1-246-243-5027x8758",
+        "servicePhone": "800920222"
+    },
+    "birthday": "1983-24-02",
+    "ip": "113.70.87.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Short set word prepare. Father career claim age. Responsibility although group short least situation green.",
+        "bio": "Wall administration culture institution that beat coach. Civil force around base. Move moment already seem network clearly."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
