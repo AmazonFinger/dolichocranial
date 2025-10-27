@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Green",
+    "age": 60,
+    "address": {
+        "street": "Thomas Pike",
+        "city": "North Nathanielton",
+        "state": "Maryland",
+        "zip": "82491"
+    },
+    "contact": {
+        "phone": "216.852.6396",
+        "servicePhone": "800271340"
+    },
+    "birthday": "1965-24-05",
+    "ip": "151.226.152.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire chair international money management. Necessary later fear daughter cover truth five. Activity week drug little.",
+        "bio": "Detail morning pattern. System mother partner image they what. Wife store care.\nRock crime Mr. Stop enter score weight.\nSoldier window beat weight try sport. Yard understand per soon pull."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
