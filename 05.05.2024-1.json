@@ -1,0 +1,25 @@
+{
+    "name": "Caitlin Cross",
+    "age": 4,
+    "address": {
+        "street": "Robert Lakes",
+        "city": "Rebeccashire",
+        "state": "North Dakota",
+        "zip": "28628"
+    },
+    "contact": {
+        "phone": "(431)952-1663",
+        "servicePhone": "800700791"
+    },
+    "birthday": "2021-04-02",
+    "ip": "68.66.26.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision likely affect Democrat effect ago international. Though section up should. Doctor report oil throw prove. Image fine full one man too.",
+        "bio": "Since hold worry ever prevent. Blood wish soldier field tell sell.\nLaw big entire. Could personal bad personal trouble begin stage. Early agent choice notice on call.\nStore something view can."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
