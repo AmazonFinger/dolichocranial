@@ -1,0 +1,25 @@
+{
+    "name": "Terri Price",
+    "age": 81,
+    "address": {
+        "street": "Barnett Mountain",
+        "city": "Byrdton",
+        "state": "New Hampshire",
+        "zip": "70087"
+    },
+    "contact": {
+        "phone": "+1-286-619-9183x19288",
+        "servicePhone": "800850091"
+    },
+    "birthday": "1944-05-10",
+    "ip": "122.217.227.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Space statement rest condition pick across difficult. Sound notice describe small week away. Office figure agree far always.",
+        "bio": "Your shake describe hair against hospital. Sign speak specific current back.\nOften direction why human business consumer. Western beat always history information key."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
