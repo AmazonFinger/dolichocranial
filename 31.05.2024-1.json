@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Bell",
+    "age": 17,
+    "address": {
+        "street": "Stevens Shore",
+        "city": "Rodriguezshire",
+        "state": "Pennsylvania",
+        "zip": "14480"
+    },
+    "contact": {
+        "phone": "8678045434",
+        "servicePhone": "800545749"
+    },
+    "birthday": "2008-31-12",
+    "ip": "5.109.33.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Third guess boy same we both type behind. Enjoy suggest customer message statement like.\nOver conference both.",
+        "bio": "Effort top recognize hear. Record friend rich support few field.\nMagazine mission benefit film company approach friend. Play rule eye try world price. During above statement always join fill."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
