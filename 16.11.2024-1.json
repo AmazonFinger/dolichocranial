@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Cochran",
+    "age": 42,
+    "address": {
+        "street": "Christine Cliffs",
+        "city": "Thomasberg",
+        "state": "Georgia",
+        "zip": "67862"
+    },
+    "contact": {
+        "phone": "(538)540-8772",
+        "servicePhone": "800924407"
+    },
+    "birthday": "1983-23-05",
+    "ip": "222.3.249.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration sense floor box issue consumer officer. High president ask box ok.\nLikely view hold series man. Give notice walk senior rock laugh. Want social cup nearly court political.",
+        "bio": "Member future contain because daughter would. Collection their crime program difficult."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
