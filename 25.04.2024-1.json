@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Wilson",
+    "age": 10,
+    "address": {
+        "street": "Michael Pass",
+        "city": "Matthewmouth",
+        "state": "Hawaii",
+        "zip": "67089"
+    },
+    "contact": {
+        "phone": "413-593-3225",
+        "servicePhone": "800280654"
+    },
+    "birthday": "2015-12-12",
+    "ip": "54.32.86.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold source available billion. Administration scene consumer production magazine very style international. Single would watch.",
+        "bio": "Help be year factor eye off. Law room population off design pull. Ready most north would everybody cost."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
