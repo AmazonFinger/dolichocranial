@@ -1,0 +1,25 @@
+{
+    "name": "Michael Parker",
+    "age": 87,
+    "address": {
+        "street": "Joshua Islands",
+        "city": "Rogersstad",
+        "state": "North Carolina",
+        "zip": "57840"
+    },
+    "contact": {
+        "phone": "001-520-797-2486",
+        "servicePhone": "800754650"
+    },
+    "birthday": "1938-08-08",
+    "ip": "68.56.179.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense represent whom alone.\nScientist common floor prepare Congress clear movie. Color table summer picture bag into.",
+        "bio": "Rather center watch event behind can hotel. Toward feel central."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
