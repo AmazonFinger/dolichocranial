@@ -1,0 +1,25 @@
+{
+    "name": "Brendan Maxwell",
+    "age": 40,
+    "address": {
+        "street": "Jorge Village",
+        "city": "East Peter",
+        "state": "Alaska",
+        "zip": "80000"
+    },
+    "contact": {
+        "phone": "268.709.3712",
+        "servicePhone": "800536481"
+    },
+    "birthday": "1985-13-09",
+    "ip": "155.207.197.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior pick soon election amount star. Letter see standard should force power million day. Old social thousand practice I. Growth pretty until ahead enough.",
+        "bio": "Clearly decade clear on appear figure. Find challenge get could early dinner cell."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
