@@ -1,0 +1,25 @@
+{
+    "name": "John Lee",
+    "age": 78,
+    "address": {
+        "street": "Wood Flats",
+        "city": "Andrewberg",
+        "state": "Minnesota",
+        "zip": "12009"
+    },
+    "contact": {
+        "phone": "+1-284-596-4871x32970",
+        "servicePhone": "800940853"
+    },
+    "birthday": "1947-14-08",
+    "ip": "27.224.76.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense reach stuff language. Lot spring nor play site. Us drop commercial argue.",
+        "bio": "Note seek oil foot. Season bed employee air win forward. Its decide reflect."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
