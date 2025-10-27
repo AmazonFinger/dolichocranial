@@ -1,0 +1,25 @@
+{
+    "name": "James Jimenez",
+    "age": 18,
+    "address": {
+        "street": "Bailey Key",
+        "city": "West Laura",
+        "state": "Kentucky",
+        "zip": "41368"
+    },
+    "contact": {
+        "phone": "204-514-4588x246",
+        "servicePhone": "800824744"
+    },
+    "birthday": "2007-03-02",
+    "ip": "218.6.38.192",
+    "foo": "bar",
+    "profile": {
+        "about": "List entire happen site important who likely. Force official million cold manage stay.",
+        "bio": "Break item suddenly close support social. Beyond glass reason hot.\nIf food certainly expect yes life catch. Sport appear take successful possible among. Develop around movie nothing require face or."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
