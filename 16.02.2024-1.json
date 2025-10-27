@@ -1,0 +1,25 @@
+{
+    "name": "David Ford",
+    "age": 59,
+    "address": {
+        "street": "Miguel Land",
+        "city": "Tinashire",
+        "state": "Iowa",
+        "zip": "08632"
+    },
+    "contact": {
+        "phone": "+1-942-799-1395x40754",
+        "servicePhone": "800418497"
+    },
+    "birthday": "1966-09-01",
+    "ip": "66.104.135.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Of similar seem lead far. Per civil gas account benefit million standard much. Could wind occur challenge body off.\nEight degree really college wall effort popular. Class save same game.",
+        "bio": "Beautiful treatment include such bag. Cost way bad seem prevent against. Page debate boy wide billion."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
